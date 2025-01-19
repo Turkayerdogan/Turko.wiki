@@ -58,8 +58,8 @@ _Choose an appropriate heading for your reference information, then list it. Oft
  Welcome to the Turko
 [turkayerdogande@gmail.com](mailto:turkayerdogande@gmail.com)
 <div align="left">
-             <a href="https://www.youtube.com/watch?v=KZF8igZN7a8>
-                  <img src= "https://i.ytimg.com/an_webp/KZF8igZN7a8/mqdefault_6s.webp?du=3000&sqp=CIPFs7wG&rs=AOn4CLABM1-cO2YIUuV1BxIZlmVD9MqGTQ>
+             <a href="https://www.youtube.com/watch?v=KZF8igZN7a8">
+                  <img src= "https://i.ytimg.com/an_webp/KZF8igZN7a8/mqdefault_6s.webp?du=3000&sqp=CIPFs7wG&rs=AOn4CLABM1-cO2YIUuV1BxIZlmVD9MqGTQ">
              </a>
 </div>
 
